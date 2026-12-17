@@ -6,6 +6,11 @@ of the cache key, so old cached answers are never reused for a different prompt.
 
 v1: minimal, only the category names.
 v2: adds a one-line definition per category and a few general rules.
+
+Fairness note: v2's definitions are the same conventions used to label the test
+set (e.g. phone bill = Utilities, gym = Health, refund = category of the
+original purchase). That is the point of the comparison ("does telling the model
+our rules help?"), but it means v2 has a built-in advantage on this test set.
 """
 
 import json
@@ -38,7 +43,7 @@ Choose exactly one category for each transaction:
 - Utilities: electricity, gas, water, internet and phone bills.
 - Transport: rideshare, taxis, public transit, fuel, parking and tolls.
 - Subscriptions: recurring memberships and digital services (streaming, software, cloud storage).
-- Shopping: buying goods in shops or online (clothes, electronics, household items, games).
+- Shopping: buying goods in shops or online (clothes, electronics, household items).
 - Health: pharmacy, doctors, dentists, labs, gyms and fitness.
 - Income: pay, wages, tax refunds, interest and other money earned.
 - Transfers: moving money between the user's own accounts, paying off a credit card, \
