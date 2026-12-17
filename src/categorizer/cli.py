@@ -8,6 +8,7 @@ from categorizer import config
 from categorizer.cache import Cache
 from categorizer.categorize import categorize
 from categorizer.errors import CategorizerError
+from categorizer.evaluate import run_eval, write_report
 from categorizer.llm import FAKE_MODEL, FakeClient, cost_usd, make_real_client
 from categorizer.loader import load_transactions
 from categorizer.prompts import PROMPT_VERSIONS
@@ -52,6 +53,37 @@ def run_command(args: argparse.Namespace) -> int:
     return 0
 
 
+def eval_command(args: argparse.Namespace) -> int:
+    client, model = get_client(args.fake)
+    cache = Cache(config.CACHE_PATH)
+    try:
+        report = run_eval(args.csv, client, model, args.prompts, cache, read_cache=not args.fresh)
+    finally:
+        cache.close()
+
+    # Fake results go to output/ (git-ignored) so they can't be mistaken for real ones.
+    out_dir = args.out_dir or (config.OUTPUT_DIR if args.fake else config.REPORTS_DIR)
+    md_path, json_path = write_report(report, out_dir, fake=args.fake)
+
+    if args.fake:
+        print("FAKE MODEL: this only proves the pipeline works. The numbers are NOT real results.")
+    for version, m in report["versions"].items():
+        seconds = m["seconds_per_100"]
+        cost = m["cost_per_100_usd"]
+        print(
+            f"{version}: accuracy {m['accuracy']:.1%} ({m['correct']}/{m['n']}), "
+            f"sec/100 {'n/a' if seconds is None else f'{seconds:.2f}'}, "
+            f"cost/100 {'n/a' if cost is None else f'${cost:.5f}'}"
+        )
+    if any(m["seconds_per_100"] is None for m in report["versions"].values()):
+        print(
+            "Note: at least one prompt version was answered entirely from the cache, so its "
+            "speed and cost show n/a. Run 'eval --fresh' to measure them."
+        )
+    print(f"Wrote {md_path} and {json_path}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="categorizer", description="Sort bank transactions into categories with Claude."
@@ -65,6 +97,15 @@ def build_parser() -> argparse.ArgumentParser:
     )
     run.add_argument("--out", type=Path, default=config.OUTPUT_DIR / "categorized.csv")
     run.add_argument("--fake", action="store_true", help="offline fake model: no key, no cost")
+
+    ev = commands.add_parser("eval", help="compare prompt versions on the labelled test set")
+    ev.add_argument("--csv", type=Path, default=config.TEST_SET_PATH, help="labelled CSV")
+    ev.add_argument("--prompts", nargs="+", default=["v1", "v2"], choices=sorted(PROMPT_VERSIONS))
+    ev.add_argument("--fake", action="store_true", help="offline fake model: no key, no cost")
+    ev.add_argument(
+        "--fresh", action="store_true", help="ignore cached answers, to re-measure speed and cost"
+    )
+    ev.add_argument("--out-dir", type=Path, default=None, help="where to write the report")
     return parser
 
 
@@ -73,8 +114,8 @@ def main(argv: list[str] | None = None) -> int:
     try:
         if args.command == "run":
             return run_command(args)
+        return eval_command(args)
     except CategorizerError as error:
         # Expected problems get a one-line message instead of a traceback.
         print(f"Error: {error}", file=sys.stderr)
         return 1
-    return 1
