@@ -1,0 +1,34 @@
+[project]
+name = "categorizer"
+version = "0.1.0"
+description = "Sorts bank-statement transactions into fixed categories with Claude, and evaluates accuracy, speed and cost."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=2.22.0",
+    "pandas>=3.1.2",
+]
+
+[project.scripts]
+categorizer = "categorizer.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
+
+[build-system]
+requires = ["uv_build>=0.8.17,<0.9.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+# E/F = pycodestyle + pyflakes basics, I = import order, B = common bug patterns, UP = modern syntax
+select = ["E", "F", "I", "B", "UP"]

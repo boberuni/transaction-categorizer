@@ -1,0 +1,20 @@
+# Secrets: the API key lives only in .env or the environment, never in git
+.env
+
+# Virtual environment and Python build files
+.venv/
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+
+# Generated files
+output/
+.cache/
+*.sqlite
+*.sqlite3
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
