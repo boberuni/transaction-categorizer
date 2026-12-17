@@ -1,0 +1,151 @@
+date,description,amount,label,tags,notes
+2026-01-01,APPFOLIO *AVALON APTS RENT,1450.00,Rent,monthly,
+2026-01-01,AUSTIN ENERGY  UTIL PMT,$55.54,Utilities,monthly,
+2026-01-02,SPOTIFY USA 877-778-1161,11.99,Subscriptions,monthly,
+2026-01-02,APPLE.COM/BILL 866-712-7753,2.99,Subscriptions,monthly|ambiguous,could be an app purchase (Shopping); small fixed monthly amount suggests iCloud
+2026-01-02,ONLINE TRANSFER TO SAV XXXXXX4821,200.00,Transfers,monthly,to own savings
+2026-01-02,STARBUCKS STORE 12345,27.78,Dining,,
+2026-01-02,CHIPOTLE 2291,$24.53,Dining,,
+2026-01-02,LYFT   *RIDE THU 8PM,35.63,Transport,,
+2026-01-03,T-MOBILE  AUTOPAY,$45.00,Utilities,monthly,phone bill
+2026-01-03,  AMAZON PRIME*1A2B3C4D5   ,14.99,Subscriptions,monthly|ambiguous,"Amazon, but a membership fee, not a purchase"
+2026-01-03,DISCOVER E-PAYMENT 0421,300.00,Transfers,monthly,paying own credit card
+2026-01-03,UNIQLO USA,$153.80,Shopping,,
+2026-01-04,COMCAST CABLE COMM 800-266-2278,79.99,Utilities,monthly,internet bill
+2026-01-04,  NETFLIX.COM 866-579-7172 CA   ,$15.49,Subscriptions,monthly,
+2026-01-04,OPENAI *CHATGPT SUBSCR,20.00,Subscriptions,monthly,
+2026-01-04,PANERA BREAD #600123, $41.85  ,Dining,,
+2026-01-05,PLANET FITNESS CLUB FEES,24.99,Health,monthly|ambiguous,gym: could be Subscriptions; 'FEES' in the name could suggest Fees
+2026-01-06,COSTCO WHSE #0123,88.03,Groceries,ambiguous,warehouse store: groceries or shopping
+2026-01-07,UNIQLO USA,128.42,Shopping,,
+2026-01-08,CVS/PHARMACY #01234,8.12,Health,,
+2026-01-09,NORTHFIELD UNIV PAYROLL DIRECT DEP,-1248.79,Income,,
+2026-01-09,DOORDASH*THAI PALACE,45.73,Dining,,
+2026-01-11,WHOLEFDS MKT #10234 AUSTIN TX,114.78,Groceries,,
+2026-01-11,ATM WITHDRAWAL 0012 MAIN ST, 110.04  ,Other,,
+2026-01-12,MOBILE DEPOSIT CHECK,($250.00),Income,ambiguous,money in: could be a gift or a transfer
+2026-01-13,MCDONALD'S F1234,43.99,Dining,,
+2026-01-16,FEDEX OFFICE 1234,83.80,Other,,
+2026-01-17,  ALDI 64021   ,$55.13,Groceries,,
+2026-01-17,WHOLEFDS MKT #10234 AUSTIN TX,15.63,Groceries,,
+2026-01-17,SQ *GREEN ACRES FARMSTAND,18.50,Groceries,ambiguous,Square merchant: market stall or food
+2026-01-18,GRUBHUB*SUSHIZONE,$37.32,Dining,,
+2026-01-18,EXXONMOBIL 4567,42.91,Transport,,
+2026-01-20,ALDI 64021,39.38,Groceries,,
+2026-01-22,DOORDASH*THAI PALACE,11.68,Dining,,
+2026-01-22,CAPMETRO TRANSIT,40.40,Transport,,
+2026-01-23,NORTHFIELD UNIV PAYROLL DIRECT DEP,"-$1,238.73",Income,,
+2026-01-23,WHOLEFDS MKT #10234 AUSTIN TX,46.93,Groceries,,
+2026-01-23,WHOLEFDS MKT #10234 AUSTIN TX,46.93,Groceries,duplicate,same charge twice on one day
+2026-01-24,ZELLE PAYMENT TO T EXAMPLE,128.95,Transfers,,
+2026-01-25,DOORDASH*THAI PALACE,46.91,Dining,,
+2026-01-25,PARKMOBILE-1 PARKING,11.32,Transport,,
+2026-01-25,CHEVRON 0091234,$43.14,Transport,,
+2026-01-26,ZELLE PAYMENT TO T EXAMPLE,$58.33,Transfers,,
+2026-01-26,FEDEX OFFICE 1234,62.44,Other,,
+2026-01-27,BEST BUY      00001234,105.99,Shopping,,
+2026-01-28,MONTHLY SERVICE FEE,12.00,Fees,,
+2026-01-28,TRADER JOE'S #552  QPS,16.52,Groceries,,
+2026-01-28,SWEETGREEN AUSTIN,19.82,Dining,,
+2026-01-28,AMAZON.COM*RT5XY12Z3,130.06,Shopping,,
+2026-01-29,STARBUCKS STORE 12345,16.86,Dining,,
+2026-02-01,AUSTIN ENERGY  UTIL PMT,80.59,Utilities,monthly,
+2026-02-01,SPOTIFY USA 877-778-1161,11.99,Subscriptions,monthly,
+2026-02-02,ONLINE TRANSFER TO SAV XXXXXX4821,200.00,Transfers,monthly,to own savings
+2026-02-02,DISCOVER E-PAYMENT 0421,300.00,Transfers,monthly,paying own credit card
+2026-02-02,CHIPOTLE 2291,$40.23,Dining,,
+2026-02-02,UBER   *EATS PENDING,$38.94,Dining,,
+2026-02-02,ZELLE PAYMENT TO A SAMPLE,82.14,Transfers,,
+2026-02-02,COSTCO WHSE #0123,132.48,Groceries,ambiguous,warehouse store: groceries or shopping
+2026-02-03,APPFOLIO *AVALON APTS RENT, 1450.00  ,Rent,monthly,
+2026-02-03,  T-MOBILE  AUTOPAY   ,45.00,Utilities,monthly,phone bill
+2026-02-03,NETFLIX.COM 866-579-7172 CA,15.49,Subscriptions,monthly,
+2026-02-03,OPENAI *CHATGPT SUBSCR,20.00,Subscriptions,monthly,
+2026-02-03,APPLE.COM/BILL 866-712-7753,2.99,Subscriptions,monthly|ambiguous,could be an app purchase (Shopping); small fixed monthly amount suggests iCloud
+2026-02-03,BEST BUY      00001234, 23.06  ,Shopping,,
+2026-02-04,AMAZON PRIME*1A2B3C4D5,14.99,Subscriptions,monthly|ambiguous,"Amazon, but a membership fee, not a purchase"
+2026-02-04,H-E-B #123 AUSTIN TX,42.76,Groceries,,
+2026-02-04,UBER   *EATS PENDING,52.31,Dining,,
+2026-02-04,WALMART.COM 8009256278,79.20,Shopping,,
+2026-02-04,TARGET        00012345 REFUND,-28.94,Shopping,refund,
+2026-02-05,COMCAST CABLE COMM 800-266-2278,79.99,Utilities,monthly,internet bill
+2026-02-05,PLANET FITNESS CLUB FEES,24.99,Health,monthly|ambiguous,gym: could be Subscriptions; 'FEES' in the name could suggest Fees
+2026-02-06,NORTHFIELD UNIV PAYROLL DIRECT DEP,(1214.73),Income,,
+2026-02-06,ALDI 64021,76.19,Groceries,,
+2026-02-06,LYFT   *RIDE THU 8PM,8.35,Transport,,
+2026-02-07,UNIV HEALTH SVCS COPAY,16.50,Health,,
+2026-02-08,SWEETGREEN AUSTIN, $14.47  ,Dining,,
+2026-02-08,  IRS TREAS 310 TAX REF   ,($612.00),Income,,
+2026-02-09,BEST BUY      00001234 RETURN, -24.19  ,Shopping,refund,
+2026-02-12,SAFEWAY #1234,93.24,Groceries,,
+2026-02-12,UBER *TRIP HELP.UBER.COM,13.97,Transport,,
+2026-02-14,  ZELLE PAYMENT TO A SAMPLE   ,$49.32,Transfers,,
+2026-02-15,LATE FEE - CREDIT CARD, 18.31  ,Fees,,
+2026-02-15,7-ELEVEN 33012,6.45,Dining,ambiguous,"snack, fuel or groceries"
+2026-02-15,LATE FEE - CREDIT CARD,18.31,Fees,duplicate,same charge twice on one day
+2026-02-17,INTEREST PAYMENT,-0.42,Income,ambiguous,tiny interest credit
+2026-02-18,UBER *TRIP REFUND,-11.64,Transport,refund,
+2026-02-19,UBER *TRIP HELP.UBER.COM, 16.91  ,Transport,,
+2026-02-20,NORTHFIELD UNIV PAYROLL DIRECT DEP," -$1,347.77  ",Income,,
+2026-02-20,AMZN FRESH*2K7AB1,64.12,Groceries,ambiguous,"Amazon, but the Fresh grocery service"
+2026-02-22,FOREIGN TRANSACTION FEE,27.89,Fees,,
+2026-02-23,ALDI 64021,20.74,Groceries,,
+2026-02-23,SHELL OIL 57444212,24.68,Transport,,
+2026-02-25,AMZN Mktp US*2K4LM1PQ0,33.29,Shopping,,
+2026-02-25,CVS/PHARMACY #01234 RETURN, -25.97  ,Health,refund,
+2026-02-26,DOORDASH*THAI PALACE,41.77,Dining,,
+2026-02-26,  VENMO *PAYMENT 1234567890   ,$19.47,Transfers,,
+2026-02-26,VENMO *PAYMENT 1234567890,19.47,Transfers,duplicate,same charge twice on one day
+2026-02-27,ZELLE PAYMENT TO T EXAMPLE,64.62,Transfers,,
+2026-02-27,TX DPS DRIVER LICENSE RENEW,$17.41,Other,,
+2026-02-28,AMZN Mktp US*2K4LM1PQ0,169.27,Shopping,,
+2026-02-28,TARGET        00012345,91.54,Shopping,,
+2026-03-01,PLANET FITNESS CLUB FEES,24.99,Health,monthly|ambiguous,gym: could be Subscriptions; 'FEES' in the name could suggest Fees
+2026-03-01,DISCOVER E-PAYMENT 0421,300.00,Transfers,monthly,paying own credit card
+2026-03-01,  H-E-B #123 AUSTIN TX   ,38.29,Groceries,,
+2026-03-01,  H-E-B #123 AUSTIN TX   , 35.75  ,Groceries,,
+2026-03-02,AUSTIN ENERGY  UTIL PMT,70.92,Utilities,monthly,
+2026-03-02,NETFLIX.COM 866-579-7172 CA,15.49,Subscriptions,monthly,
+2026-03-02,ONLINE TRANSFER TO SAV XXXXXX4821,$200.00,Transfers,monthly,to own savings
+2026-03-02,LYFT   *RIDE THU 8PM,35.37,Transport,,
+2026-03-03,APPFOLIO *AVALON APTS RENT, 1450.00  ,Rent,monthly,
+2026-03-03,COMCAST CABLE COMM 800-266-2278,79.99,Utilities,monthly,internet bill
+2026-03-03,OPENAI *CHATGPT SUBSCR,20.00,Subscriptions,monthly,
+2026-03-03,APPLE.COM/BILL 866-712-7753,2.99,Subscriptions,monthly|ambiguous,could be an app purchase (Shopping); small fixed monthly amount suggests iCloud
+2026-03-03,WHOLEFDS MKT #10234 AUSTIN TX,101.63,Groceries,,
+2026-03-03,ZELLE PAYMENT TO T EXAMPLE,64.40,Transfers,,
+2026-03-04,T-MOBILE  AUTOPAY,45.00,Utilities,monthly,phone bill
+2026-03-04,SPOTIFY USA 877-778-1161, 11.99  ,Subscriptions,monthly,
+2026-03-05,AMAZON PRIME*1A2B3C4D5,14.99,Subscriptions,monthly|ambiguous,"Amazon, but a membership fee, not a purchase"
+2026-03-05,DOORDASH*THAI PALACE,$25.86,Dining,,
+2026-03-05,WALMART SUPERCENTER #1234,57.36,Groceries,ambiguous,sells food and goods
+2026-03-06,NORTHFIELD UNIV PAYROLL DIRECT DEP,-1314.31,Income,,
+2026-03-06,PARKMOBILE-1 PARKING,21.83,Transport,,
+2026-03-08,EXXONMOBIL 4567,10.34,Transport,,
+2026-03-08,WALMART.COM 8009256278,172.84,Shopping,,
+2026-03-09,CHEVRON 0091234,35.10,Transport,,
+2026-03-09,CVS/PHARMACY #01234,72.80,Health,,
+2026-03-09,ATM WITHDRAWAL 0012 MAIN ST,$114.52,Other,,
+2026-03-10,DOORDASH*THAI PALACE,24.35,Dining,,
+2026-03-10,DOORDASH*THAI PALACE REFUND,-36.52,Dining,refund,
+2026-03-11,STARBUCKS STORE 12345,53.09,Dining,,
+2026-03-13,ALDI 64021,107.68,Groceries,,
+2026-03-15,MCDONALD'S F1234, 30.95  ,Dining,,
+2026-03-15,VENMO CASHOUT,-85.00,Transfers,ambiguous,money in: moving own Venmo balance
+2026-03-16,WHOLEFDS MKT #10234 AUSTIN TX,92.25,Groceries,,
+2026-03-16,TST* JOES PIZZA - DOWNTOWN,13.90,Dining,,
+2026-03-16,IKEA AUSTIN,$106.14,Shopping,,
+2026-03-17,KROGER #0421, 92.67  ,Groceries,,
+2026-03-18,FOREIGN TRANSACTION FEE,17.33,Fees,,
+2026-03-18,AMZN Mktp US*RETURN 7Q2,($41.11),Shopping,refund,
+2026-03-20,  NORTHFIELD UNIV PAYROLL DIRECT DEP   ,-1257.87,Income,,
+2026-03-23,KROGER #0421,97.30,Groceries,,
+2026-03-24,  IKEA AUSTIN   ,36.52,Shopping,,
+2026-03-26,ALDI 64021,23.53,Groceries,,
+2026-03-26,  WALGREENS #1234   ,58.80,Health,,
+2026-03-26,PAYPAL *STEAMGAMES,$29.99,Shopping,ambiguous,games: Shopping or Other
+2026-03-26,WALGREENS #1234,58.80,Health,duplicate,same charge twice on one day
+2026-03-27,NON-NETWORK ATM FEE,14.22,Fees,,
+2026-03-28,MONTHLY SERVICE FEE,$12.00,Fees,,
+2026-03-28,TX DPS DRIVER LICENSE RENEW, 8.92  ,Other,,
+2026-03-31,  WALGREENS #1234   ,59.44,Health,,
