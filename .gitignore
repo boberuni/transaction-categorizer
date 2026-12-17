@@ -18,3 +18,6 @@ output/
 # Tool caches
 .pytest_cache/
 .ruff_cache/
+
+# local agent downloads
+_agent_results/
