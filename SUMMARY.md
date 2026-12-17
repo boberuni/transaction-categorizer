@@ -75,7 +75,7 @@ part was written, assuming the code was wrong.
 7. The `date` column is passed through, not validated.
 8. Two runs at the same time could hit "database is locked" from SQLite (traceback).
 9. Prices are hard-coded in `config.py`. Re-check them before quoting costs.
-10. Commits are authored as "Claude (AI assistant)". Keep that or amend the author as you prefer.
+10. Built with a Claude agent from Dominique's spec; commits are under Dominique's name.
 
 ## 3 design decisions to explain in an interview
 
