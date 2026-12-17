@@ -52,6 +52,14 @@ def test_run_input_errors_are_one_clear_line(tmp_path, capsys, content, message)
     assert "Traceback" not in err
 
 
+def test_unwritable_output_is_a_clear_error(tmp_path, capsys):
+    path = write_csv(tmp_path, "date,description,amount\n2026-01-01,A,1.00\n")
+    blocker = tmp_path / "blocker"
+    blocker.write_text("a file, so it can't be used as a folder", encoding="utf-8")
+    assert cli.main(["run", str(path), "--fake", "--out", str(blocker / "out.csv")]) == 1
+    assert capsys.readouterr().err.startswith("Error: could not read or write a file")
+
+
 def test_run_without_key_or_cache_explains_what_to_do(tmp_path, capsys):
     path = write_csv(tmp_path, "date,description,amount\n2026-01-01,A,1.00\n")
     assert cli.main(["run", str(path)]) == 1

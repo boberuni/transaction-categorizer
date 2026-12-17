@@ -119,3 +119,7 @@ def main(argv: list[str] | None = None) -> int:
         # Expected problems get a one-line message instead of a traceback.
         print(f"Error: {error}", file=sys.stderr)
         return 1
+    except OSError as error:
+        # E.g. the output CSV is open in Excel (Windows locks it) or a folder isn't writable.
+        print(f"Error: could not read or write a file: {error}", file=sys.stderr)
+        return 1
