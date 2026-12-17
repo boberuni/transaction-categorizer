@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-16",
+  "model": "claude-haiku-5-5",
+  "test_set": "data\\test_set.csv",
+  "test_set_sha256": "fd3f2066102bb7555e7d25156b9e77f97d55204d3962ea74325f3ee3cbd4a3e0",
+  "rows": 150,
+  "read_cache": false,
+  "versions": {
+    "v1": {
+      "n": 150,
+      "correct": 145,
+      "accuracy": 0.9666666666666667,
+      "per_category": {
+        "Dining": {
+          "n": 22,
+          "correct": 21,
+          "accuracy": 0.9545454545454546
+        },
+        "Fees": {
+          "n": 7,
+          "correct": 7,
+          "accuracy": 1.0
+        },
+        "Groceries": {
+          "n": 24,
+          "correct": 24,
+          "accuracy": 1.0
+        },
+        "Health": {
+          "n": 10,
+          "correct": 10,
+          "accuracy": 1.0
+        },
+        "Income": {
+          "n": 9,
+          "correct": 8,
+          "accuracy": 0.8888888888888888
+        },
+        "Other": {
+          "n": 6,
+          "correct": 4,
+          "accuracy": 0.6666666666666666
+        },
+        "Rent": {
+          "n": 3,
+          "correct": 3,
+          "accuracy": 1.0
+        },
+        "Shopping": {
+          "n": 16,
+          "correct": 15,
+          "accuracy": 0.9375
+        },
+        "Subscriptions": {
+          "n": 15,
+          "correct": 15,
+          "accuracy": 1.0
+        },
+        "Transfers": {
+          "n": 15,
+          "correct": 15,
+          "accuracy": 1.0
+        },
+        "Transport": {
+          "n": 14,
+          "correct": 14,
+          "accuracy": 1.0
+        },
+        "Utilities": {
+          "n": 9,
+          "correct": 9,
+          "accuracy": 1.0
+        }
+      },
+      "confusions": [
+        {
+          "label": "Other",
+          "predicted": "Shopping",
+          "count": 2
+        },
+        {
+          "label": "Dining",
+          "predicted": "Other",
+          "count": 1
+        },
+        {
+          "label": "Income",
+          "predicted": "Other",
+          "count": 1
+        },
+        {
+          "label": "Shopping",
+          "predicted": "Subscriptions",
+          "count": 1
+        }
+      ],
+      "unanswered_rows": 0,
+      "stats": {
+        "rows": 150,
+        "unique": 123,
+        "from_cache": 0,
+        "sent_to_api": 123,
+        "unanswered": 0,
+        "requests": 5,
+        "input_tokens": 7334,
+        "output_tokens": 2862,
+        "api_seconds": 13.485072300012689
+      },
+      "cost_usd": 0.0021644,
+      "seconds_per_100": 10.963473414644463,
+      "cost_per_100_usd": 0.0017596747967479672
+    },
+    "v2": {
+      "n": 150,
+      "correct": 147,
+      "accuracy": 0.98,
+      "per_category": {
+        "Dining": {
+          "n": 22,
+          "correct": 21,
+          "accuracy": 0.9545454545454546
+        },
+        "Fees": {
+          "n": 7,
+          "correct": 7,
+          "accuracy": 1.0
+        },
+        "Groceries": {
+          "n": 24,
+          "correct": 24,
+          "accuracy": 1.0
+        },
+        "Health": {
+          "n": 10,
+          "correct": 10,
+          "accuracy": 1.0
+        },
+        "Income": {
+          "n": 9,
+          "correct": 9,
+          "accuracy": 1.0
+        },
+        "Other": {
+          "n": 6,
+          "correct": 4,
+          "accuracy": 0.6666666666666666
+        },
+        "Rent": {
+          "n": 3,
+          "correct": 3,
+          "accuracy": 1.0
+        },
+        "Shopping": {
+          "n": 16,
+          "correct": 16,
+          "accuracy": 1.0
+        },
+        "Subscriptions": {
+          "n": 15,
+          "correct": 15,
+          "accuracy": 1.0
+        },
+        "Transfers": {
+          "n": 15,
+          "correct": 15,
+          "accuracy": 1.0
+        },
+        "Transport": {
+          "n": 14,
+          "correct": 14,
+          "accuracy": 1.0
+        },
+        "Utilities": {
+          "n": 9,
+          "correct": 9,
+          "accuracy": 1.0
+        }
+      },
+      "confusions": [
+        {
+          "label": "Other",
+          "predicted": "Shopping",
+          "count": 2
+        },
+        {
+          "label": "Dining",
+          "predicted": "Groceries",
+          "count": 1
+        }
+      ],
+      "unanswered_rows": 0,
+      "stats": {
+        "rows": 150,
+        "unique": 123,
+        "from_cache": 0,
+        "sent_to_api": 123,
+        "unanswered": 0,
+        "requests": 5,
+        "input_tokens": 9699,
+        "output_tokens": 4018,
+        "api_seconds": 16.044586400006665
+      },
+      "cost_usd": 0.0029789,
+      "seconds_per_100": 13.044379186997288,
+      "cost_per_100_usd": 0.002421869918699187
+    }
+  },
+  "fake": false
+}
